@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "taxi",
+      "amount": 24
+    },
+    {
+      "name": "lunch",
+      "amount": 16
+    }
+  ],
+  "total": 40
+}
